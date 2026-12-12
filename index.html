@@ -3,343 +3,307 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Guilherme Hartje | Consultoria de treino online</title>
-<meta name="description" content="Consultoria de treino online com acompanhamento individual. Fale direto com o personal trainer Guilherme Hartje.">
-<meta property="og:title" content="Consultoria de treino online com Guilherme Hartje">
-<meta property="og:description" content="Treino individual, ajustado à sua rotina e ao seu objetivo.">
+<title>Guilherme Hartje | Personal trainer presencial e online</title>
+<meta name="description" content="Treino personalizado presencial em Guaramirim (SC) e consultoria online com acompanhamento de perto. Fale direto com o personal trainer Guilherme Hartje.">
+<meta property="og:title" content="Guilherme Hartje | Treino personalizado">
+<meta property="og:description" content="Treino feito pra sua rotina e seu objetivo, presencial ou online.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://personal-guilherme.vercel.app/">
-<meta property="og:image" content="https://personal-guilherme.vercel.app/og-image.jpg">
+<meta property="og:url" content="https://site-guilherme-hartje.vercel.app/">
+<meta property="og:image" content="https://site-guilherme-hartje.vercel.app/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Guilherme Hartje, personal trainer, consultoria de treino online">
+<meta property="og:image:alt" content="Guilherme Hartje, personal trainer, treino presencial e online">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="canonical" href="https://personal-guilherme.vercel.app/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%232E5E3E'/%3E%3Ctext x='32' y='45' font-family='Arial' font-weight='700' font-size='38' text-anchor='middle' fill='%23E9EAE5'%3EG%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#E9EAE5">
+<link rel="canonical" href="https://site-guilherme-hartje.vercel.app/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23D7141F'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='900' font-size='38' text-anchor='middle' fill='%23ffffff'%3EG%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#0B0B0B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,200..800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --parede: #E9EAE5;
-    --camiseta: #0C0C0C;
-    --folha: #2E5E3E;
-    --folha-escura: #1E3F2A;
-    --pele: #C98F6B;
-    --texto-suave: #4B4F4A;
-    --font: "Bricolage Grotesque", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  :root{
+    --bg:#0B0B0B; --bg2:#131313; --card:#181818; --line:#2A2A2A;
+    --txt:#FFFFFF; --sub:#BDBDBD; --mute:#8F8F8F;
+    --red:#D7141F; --red2:#FF4B55;
+    --wrap:1160px;
   }
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: var(--parede);
-    color: var(--camiseta);
-    font-family: var(--font);
-    font-size: 1.0625rem;
-    line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; }
-  :focus-visible { outline: 3px solid var(--folha); outline-offset: 3px; }
-  .escuro :focus-visible { outline-color: var(--parede); }
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html{scroll-behavior:smooth}
+  html,body{overflow-x:clip}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit}
+  .wrap{max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  h1,h2,.display{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.5px;line-height:1.02;margin:0}
+  h2{font-size:clamp(40px,6vw,72px)}
+  h3{margin:0;font-size:20px;line-height:1.25}
+  p{margin:0}
+  section{padding:96px 0}
+  .tag{display:inline-block;font-size:13px;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:var(--red2);margin-bottom:16px}
+  .sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:48px}
+  .sec-head p{max-width:420px;color:var(--sub)}
+  .stripe{display:inline-block;background:var(--red);padding:2px 14px;transform:skew(-6deg)}
+  .stripe>span{display:inline-block;transform:skew(6deg)}
 
-  .wrap { width: min(100% - 2.5rem, 70rem); margin-inline: auto; }
+  /* botões */
+  .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;background:var(--red);color:#fff;text-decoration:none;font-weight:800;font-size:16px;letter-spacing:1.5px;text-transform:uppercase;border-radius:4px;transition:background .2s,transform .2s}
+  .cta:hover{background:#B30F18;transform:translateY(-2px)}
+  .cta-sec{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border:2px solid #fff;border-radius:4px;text-decoration:none;font-weight:700;font-size:15px;transition:background .2s,color .2s}
+  .cta-sec:hover{background:#fff;color:var(--bg)}
+  .cta svg,.cta-sec svg{width:20px;height:20px;flex-shrink:0}
 
-  /* Botão */
-  .cta {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 3.6rem;
-    padding: .9rem 2rem;
-    background: var(--folha);
-    color: #fff;
-    font: 700 1.15rem/1.1 var(--font);
-    text-decoration: none;
-    border-radius: .3rem;
-    transition: background .15s ease, transform .15s ease;
-  }
-  .cta:hover { background: var(--folha-escura); }
-  .cta:active { transform: scale(.98); }
-  .escuro .cta { background: var(--parede); color: var(--camiseta); }
-  .escuro .cta:hover { background: #fff; }
+  /* topo */
+  .topo{position:absolute;top:0;left:0;right:0;z-index:5;padding:22px 0}
+  .topo .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .marca{font-family:Anton,sans-serif;font-size:24px;letter-spacing:1px;text-decoration:none;text-transform:uppercase}
+  .marca b{color:var(--red2);font-weight:400}
+  .menu{display:flex;gap:28px;font-size:14px;font-weight:600}
+  .menu a{text-decoration:none;color:var(--sub)} .menu a:hover{color:#fff}
+  @media (max-width:820px){.menu{display:none}}
 
-  .link-perfil { font-weight: 600; text-underline-offset: .25em; }
-
-  /* Hero */
-  .hero { padding: clamp(1.75rem, 5vw, 4rem) 0 clamp(3rem, 7vw, 5.5rem); }
-  .hero .wrap { display: grid; gap: 2.25rem; align-items: center; }
-  h1 {
-    margin: 0 0 1.5rem;
-    font-weight: 800;
-    font-stretch: 75%;
-    font-size: clamp(2.9rem, 11.5vw, 6.4rem);
-    line-height: .92;
-    letter-spacing: -.012em;
-  }
-  .hero .lead { max-width: 33rem; margin: 0 0 2rem; font-size: 1.2rem; }
-  .hero .acao { display: flex; flex-direction: column; align-items: flex-start; gap: .9rem; }
-  .hero .nota { font-size: .95rem; color: var(--texto-suave); max-width: 28rem; }
-
-  .fatos {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 2.25rem 0 0;
-    padding: 0;
-    list-style: none;
-    font-weight: 600;
-    font-size: .98rem;
-  }
-  .fatos li { padding: .15rem 1rem .15rem 0; margin-right: 1rem; border-right: 2px solid rgba(12,12,12,.25); }
-  .fatos li:last-child { border-right: 0; margin-right: 0; padding-right: 0; }
-
-  .retrato { position: relative; margin: 0; max-width: 30rem; justify-self: center; width: 100%; }
-  .retrato::before {
-    content: "";
-    position: absolute;
-    inset: 1.1rem -1.1rem -1.1rem 1.1rem;
-    background: var(--folha);
-    border-radius: .3rem;
-  }
-  .retrato img {
-    position: relative;
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 3 / 4;
-    object-fit: cover;
-    object-position: 50% 20%;
-    border-radius: .3rem;
-    animation: revela 1s cubic-bezier(.2, .8, .2, 1) both;
-  }
-  @keyframes revela {
-    from { clip-path: inset(100% 0 0 0); }
-    to   { clip-path: inset(0 0 0 0); }
+  /* hero */
+  .hero{position:relative;overflow:hidden;padding:140px 0 80px;background:radial-gradient(60% 70% at 78% 45%,rgba(215,20,31,.55) 0%,rgba(215,20,31,.12) 45%,rgba(11,11,11,0) 75%),var(--bg)}
+  .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+  .hero h1{font-size:clamp(52px,8.4vw,112px);line-height:1.02}
+  .hero h1 .r{color:var(--red2)}
+  .lead{margin-top:24px;font-size:19px;color:var(--sub);max-width:540px}
+  .acao{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px}
+  .nota{font-size:14px;color:var(--mute);max-width:230px;line-height:1.4}
+  .fatos{list-style:none;padding:0;margin:40px 0 0;display:flex;flex-wrap:wrap;gap:10px}
+  .fatos li{border:1px solid #3A3A3A;border-radius:999px;padding:7px 16px;font-size:14px;font-weight:600;color:#E5E5E5}
+  .retrato{position:relative;z-index:0;isolation:isolate;margin:0;justify-self:end;width:100%;max-width:440px}
+  .retrato img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;filter:contrast(1.05)}
+  .retrato::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:3px solid var(--red);border-radius:6px;z-index:-1}
+  .retrato figcaption{position:absolute;left:-24px;bottom:28px;background:var(--red);padding:12px 18px;font-weight:800;font-size:14px;letter-spacing:1.5px;text-transform:uppercase;line-height:1.3}
+  @media (max-width:860px){
+    .hero{padding-top:110px}
+    .hero .wrap{grid-template-columns:1fr}
+    .retrato{justify-self:center;max-width:360px;margin-top:16px}
+    .retrato figcaption{left:-8px}
   }
 
-  /* Seções */
-  section { padding: clamp(3.5rem, 9vw, 6.5rem) 0; }
-  h2 {
-    margin: 0 0 2.25rem;
-    max-width: 20ch;
-    font-weight: 800;
-    font-stretch: 78%;
-    font-size: clamp(2.1rem, 6.5vw, 3.7rem);
-    line-height: 1;
-    letter-spacing: -.01em;
+  /* faixa */
+  .faixa{background:var(--red);overflow:hidden;white-space:nowrap;padding:14px 0;transform:rotate(-1.2deg);margin:-10px -20px 0}
+  .faixa div{display:inline-block;font-family:Anton,sans-serif;font-size:26px;text-transform:uppercase;letter-spacing:1px;animation:corre 28s linear infinite}
+  .faixa span{margin:0 22px;opacity:.6}
+  @keyframes corre{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.faixa div{animation:none}}
+
+  /* problema */
+  .problema h2{max-width:860px}
+  .linhas{margin-top:48px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+  .linha{background:var(--card);padding:32px 28px;border-radius:6px;color:#E5E5E5;font-size:18px;position:relative}
+  .linha::before{content:"✕";display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:rgba(215,20,31,.15);color:var(--red2);font-weight:800;margin-bottom:18px}
+  .saida{margin-top:40px;font-size:22px;font-weight:600;max-width:760px}
+  .saida b{color:var(--red2)}
+  @media (max-width:820px){.linhas{grid-template-columns:1fr}}
+
+  /* serviços */
+  .servicos{background:var(--bg2)}
+  .grade4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+  .serv{background:var(--card);border-radius:6px;padding:32px 26px;border-bottom:4px solid var(--red);display:flex;flex-direction:column;gap:14px}
+  .serv svg{width:40px;height:40px;stroke:var(--red2)}
+  .serv p{color:var(--sub);font-size:15.5px}
+  @media (max-width:980px){.grade4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media (max-width:560px){.grade4{grid-template-columns:1fr}}
+
+  /* como funciona */
+  .passos{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;counter-reset:p;border-top:1px solid var(--line)}
+  .passos li{counter-increment:p;padding:36px 32px 8px 0;border-right:1px solid var(--line);margin-right:32px}
+  .passos li:last-child{border-right:0;margin-right:0}
+  .passos li::before{content:"0" counter(p);display:block;font-family:Anton,sans-serif;font-size:64px;line-height:1;color:var(--red);margin-bottom:18px}
+  .passos p{margin-top:10px;color:var(--sub)}
+  .incluso{margin-top:56px;background:var(--card);border-radius:6px;padding:32px;display:flex;flex-wrap:wrap;gap:16px 40px;align-items:center}
+  .incluso h3{font-size:14px;letter-spacing:3px;text-transform:uppercase;color:var(--red2)}
+  .incluso ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px}
+  .incluso li{font-weight:600}
+  .incluso li::before{content:"✓";color:var(--red2);margin-right:8px;font-weight:800}
+  @media (max-width:820px){
+    .passos{grid-template-columns:1fr}
+    .passos li{border-right:0;margin-right:0;border-bottom:1px solid var(--line);padding:28px 0}
+    .passos li:last-child{border-bottom:0}
   }
 
-  /* Problema */
-  .problema { background: var(--camiseta); color: var(--parede); }
-  .problema h2 { color: var(--parede); }
-  .problema .linhas { display: grid; gap: 0; }
-  .problema .linha {
-    padding: 1.4rem 0;
-    border-top: 2px solid rgba(233,234,229,.22);
-    font-size: clamp(1.3rem, 3.8vw, 1.9rem);
-    font-weight: 600;
-    font-stretch: 85%;
-    line-height: 1.2;
-    max-width: 36ch;
-  }
-  .problema .linha:last-child { border-bottom: 2px solid rgba(233,234,229,.22); }
-  .problema .saida { margin: 2rem 0 0; max-width: 34rem; font-size: 1.15rem; color: var(--pele); font-weight: 600; }
+  /* planos */
+  .planos{background:var(--bg2)}
+  .grade3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;align-items:stretch}
+  .plano{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:36px 30px;display:flex;flex-direction:column;gap:22px}
+  .plano .sub{color:var(--mute);font-size:14px;margin-top:4px}
+  .plano ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;color:#E0E0E0;font-size:15.5px}
+  .plano li::before{content:"✓";color:var(--red2);font-weight:800;margin-right:10px}
+  .preco{margin-top:auto}
+  .preco .valor{font-family:Anton,sans-serif;font-size:52px;line-height:1}
+  .preco .det{font-size:14px;color:var(--sub);margin-top:6px}
+  .plano .cta,.plano .cta-sec{width:100%;justify-content:center;margin-top:auto}
+  .plano.destaque{background:var(--red);border-color:var(--red);position:relative}
+  .plano.destaque .sub,.plano.destaque .preco .det{color:#FFE1E3}
+  .plano.destaque li::before{color:#fff}
+  .plano.destaque .cta{background:#0B0B0B} .plano.destaque .cta:hover{background:#000}
+  .selo{position:absolute;top:-14px;left:30px;background:#fff;color:var(--red);font-size:12px;font-weight:800;letter-spacing:2px;padding:6px 12px;border-radius:999px}
+  .diferenciais{margin-top:28px;display:flex;flex-wrap:wrap;gap:10px 28px;color:var(--sub);font-size:15px}
+  .diferenciais b{color:#fff}
+  @media (max-width:900px){.grade3{grid-template-columns:1fr;max-width:480px;margin:0 auto}}
 
-  /* Como funciona: é uma sequência, por isso numerada */
-  .passos { list-style: none; margin: 0; padding: 0; display: grid; gap: 2.5rem; counter-reset: passo; }
-  .passos li { position: relative; padding-left: 4.5rem; counter-increment: passo; }
-  .passos li::before {
-    content: counter(passo);
-    position: absolute;
-    left: 0;
-    top: -.35rem;
-    width: 3.1rem;
-    height: 3.1rem;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: var(--folha);
-    color: #fff;
-    font-weight: 800;
-    font-size: 1.5rem;
-  }
-  .passos h3 { margin: 0 0 .35rem; font-size: 1.5rem; font-weight: 800; font-stretch: 85%; line-height: 1.1; }
-  .passos p { margin: 0; max-width: 36rem; }
+  /* para quem */
+  .duas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+  .duas>div{border-radius:6px;padding:36px 32px;background:var(--card)}
+  .duas h3{font-size:22px;margin-bottom:20px}
+  .duas ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:14px}
+  .duas li{display:flex;gap:12px;color:#E5E5E5}
+  .duas .sim li::before{content:"✓";color:#4ADE80;font-weight:800}
+  .duas .nao{background:transparent;border:1px dashed #3A3A3A}
+  .duas .nao li{color:var(--sub)}
+  .duas .nao li::before{content:"✕";color:var(--red2);font-weight:800}
+  @media (max-width:760px){.duas{grid-template-columns:1fr}}
 
-  /* Para quem é */
-  .perfil-ideal { background: #DDDED7; }
-  .duas { display: grid; gap: 2.5rem; }
-  .duas h3 { margin: 0 0 1rem; font-size: 1.5rem; font-weight: 800; font-stretch: 85%; }
-  .duas ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .85rem; }
-  .duas li { padding-left: 1.6rem; position: relative; max-width: 30rem; }
-  .duas li::before { content: ""; position: absolute; left: 0; top: .6em; width: .8rem; height: 3px; background: var(--folha); }
-  .duas .nao li::before { background: var(--camiseta); }
+  /* sobre */
+  .sobre{background:var(--bg2)}
+  .sobre .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+  .sobre figure{margin:0;position:relative}
+  .sobre figure img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;filter:grayscale(.15)}
+  .sobre figure::after{content:"";position:absolute;left:-14px;top:-14px;width:120px;height:120px;border-left:4px solid var(--red);border-top:4px solid var(--red)}
+  .sobre .nome{font-family:Anton,sans-serif;font-size:28px;text-transform:uppercase;margin:24px 0 12px;color:var(--red2)}
+  .sobre .txt p{color:#E0E0E0;margin-bottom:14px}
+  .formacao{list-style:none;margin:28px 0 32px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .formacao li{border-left:3px solid var(--red);background:var(--card);padding:14px 16px;font-weight:600;font-size:15px;line-height:1.35}
+  @media (max-width:860px){.sobre .wrap{grid-template-columns:1fr;gap:40px}.sobre figure{max-width:380px}}
+  @media (max-width:480px){.formacao{grid-template-columns:1fr}}
 
-  /* Sobre */
-  .sobre .wrap { display: grid; gap: 1.25rem; }
-  .sobre p { margin: 0; max-width: 38rem; font-size: 1.15rem; }
-  .sobre .nome { font-size: 1.8rem; font-weight: 800; font-stretch: 78%; line-height: 1.05; }
+  /* depoimentos */
+  .depoimentos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .dep{margin:0;background:var(--card);border-radius:6px;padding:28px}
+  .dep img{border-radius:4px;margin-bottom:16px;aspect-ratio:4/5;object-fit:cover;width:100%}
+  .dep blockquote{margin:0 0 14px;font-size:17px}
+  .dep figcaption{color:var(--sub);font-size:14px}
 
-  /* Perguntas */
-  .perguntas details { border-top: 2px solid rgba(12,12,12,.2); padding: 1.1rem 0; max-width: 44rem; }
-  .perguntas details:last-of-type { border-bottom: 2px solid rgba(12,12,12,.2); }
-  .perguntas summary {
-    cursor: pointer;
-    font-weight: 700;
-    font-size: 1.2rem;
-    font-stretch: 90%;
-    list-style: none;
-    display: flex;
-    justify-content: space-between;
-    gap: 1rem;
-  }
-  .perguntas summary::-webkit-details-marker { display: none; }
-  .perguntas summary::after { content: "+"; font-weight: 400; font-size: 1.6rem; line-height: 1; }
-  .perguntas details[open] summary::after { content: "\2212"; }
-  .perguntas details p { margin: .8rem 0 0; max-width: 38rem; }
+  /* perguntas */
+  .perguntas .wrap{max-width:860px}
+  details{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;list-style:none;padding:24px 44px 24px 0;font-weight:700;font-size:18px;position:relative}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";position:absolute;right:4px;top:50%;transform:translateY(-50%);font-size:28px;font-weight:400;color:var(--red2);transition:transform .2s}
+  details[open] summary::after{transform:translateY(-50%) rotate(45deg)}
+  details p{padding:0 0 24px;color:var(--sub);max-width:720px}
+  summary:focus-visible,.cta:focus-visible,.cta-sec:focus-visible,a:focus-visible{outline:3px solid var(--red2);outline-offset:3px}
 
-  /* Final */
-  .final { background: var(--folha); color: #fff; }
-  .final.escuro { background: var(--folha); }
-  .final h2 { color: #fff; max-width: 18ch; }
-  .final p { max-width: 32rem; margin: 0 0 2rem; font-size: 1.15rem; }
-  .final .cta { background: var(--parede); color: var(--camiseta); }
-  .final .cta:hover { background: #fff; }
-  .final .secundario { display: block; margin-top: 1.5rem; font-size: .98rem; }
+  /* final */
+  .final{position:relative;overflow:hidden;text-align:center;padding:120px 0;background:radial-gradient(55% 80% at 50% 100%,rgba(215,20,31,.55),rgba(11,11,11,0) 70%),var(--bg)}
+  .final h2{font-size:clamp(48px,8vw,104px)}
+  .final p{margin:24px auto 36px;color:var(--sub);max-width:560px;font-size:19px}
+  .secundario{display:block;margin-top:22px;color:var(--mute);font-size:15px}
+  .contatos{margin-top:36px;display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;font-weight:600}
+  .contatos a{text-decoration:none;color:#E5E5E5} .contatos a:hover{color:var(--red2)}
 
-  footer { padding: 1.75rem 0 6rem; font-size: .9rem; color: var(--texto-suave); }
+  footer{border-top:1px solid var(--line);padding:28px 0 100px;color:var(--mute);font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+  .aviso{display:block;width:100%;font-size:12px;margin-top:8px}
 
-  /* Barra fixa no celular */
-  .fixa {
-    position: fixed;
-    inset: auto 0 0 0;
-    z-index: 10;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    padding: .75rem 1.25rem calc(.75rem + env(safe-area-inset-bottom));
-    background: var(--camiseta);
-    color: var(--parede);
-    transform: translateY(110%);
-    transition: transform .25s ease;
-  }
-  .fixa.visivel { transform: translateY(0); }
-  .fixa b { font-weight: 700; font-size: 1rem; line-height: 1.2; }
-  .fixa .cta { min-height: 2.9rem; padding: .7rem 1.25rem; font-size: 1rem; flex: none; background: var(--parede); color: var(--camiseta); }
-
-
-  [hidden] { display: none !important; }
-
-  /* Botão secundário (seguir no Instagram) */
-  .cta-sec {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    min-height: 3.1rem;
-    padding: .7rem 1.5rem;
-    border: 2px solid currentColor;
-    color: inherit;
-    font: 700 1rem/1.1 var(--font);
-    text-decoration: none;
-    border-radius: .3rem;
-    transition: background .15s ease, color .15s ease;
-  }
-  .cta-sec:hover { background: var(--camiseta); color: var(--parede); border-color: var(--camiseta); }
-  .final .cta-sec { margin-top: 1.25rem; }
-  .final .cta-sec:hover { background: var(--parede); color: var(--camiseta); border-color: var(--parede); }
-  .sobre .cta-sec { justify-self: start; margin-top: .5rem; }
-
-  /* O que está incluso */
-  .incluso { margin-top: 3.5rem; }
-  .incluso h3 { margin: 0 0 1rem; font-size: 1.5rem; font-weight: 800; font-stretch: 85%; line-height: 1.1; }
-  .incluso ul { margin: 0; padding: 0; list-style: none; display: grid; gap: .85rem; }
-  .incluso li { padding-left: 1.6rem; position: relative; max-width: 34rem; }
-  .incluso li::before { content: ""; position: absolute; left: 0; top: .6em; width: .8rem; height: 3px; background: var(--folha); }
-
-  /* Resultados de alunos */
-  .prova { padding-top: 0; }
-  .prova .wrap { border-top: 2px solid rgba(12,12,12,.2); padding-top: clamp(3.5rem, 9vw, 6.5rem); }
-  .depoimentos { display: grid; gap: 2.5rem; }
-  .dep { margin: 0; }
-  .dep img { display: block; width: 100%; max-width: 22rem; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: .3rem; margin-bottom: 1rem; }
-  .dep blockquote { margin: 0 0 1rem; padding-left: 1.1rem; border-left: 4px solid var(--folha); font-size: 1.25rem; font-weight: 600; font-stretch: 90%; line-height: 1.35; max-width: 30rem; }
-  .dep figcaption { font-size: .98rem; color: var(--texto-suave); }
-  .dep figcaption b { color: var(--camiseta); }
-
-  .final .preco { font-weight: 700; font-size: 1.25rem; }
-  footer .aviso { display: block; margin-top: .5rem; }
-  @media (min-width: 52rem) {
-    .depoimentos { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
-    .incluso ul { grid-template-columns: 1fr 1fr; column-gap: 3rem; }
-  }
-
-  @media (min-width: 52rem) {
-    .hero .wrap { grid-template-columns: 1.15fr .85fr; gap: 4.5rem; }
-    .hero .acao { flex-direction: row; align-items: center; gap: 1.5rem; }
-    .problema .linhas { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
-    .problema .linha { border-bottom: 0 !important; padding-right: 1rem; }
-    .problema .linha:last-child { border-bottom: 0; }
-    .passos { grid-template-columns: repeat(3, 1fr); gap: 3rem; }
-    .passos li { padding-left: 0; padding-top: 4.25rem; }
-    .passos li::before { top: 0; }
-    .duas { grid-template-columns: 1fr 1fr; gap: 5rem; }
-    .fixa { display: none; }
-    footer { padding-bottom: 2rem; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    html { scroll-behavior: auto; }
-    .retrato img { animation: none; }
-    .cta, .fixa { transition: none; }
-  }
+  /* barra fixa no celular */
+  .fixa{position:fixed;left:12px;right:12px;bottom:12px;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;background:rgba(19,19,19,.96);border:1px solid var(--line);border-radius:8px;padding:10px 10px 10px 16px;backdrop-filter:blur(8px);transform:translateY(140%);transition:transform .25s}
+  .fixa.visivel{transform:none}
+  .fixa b{font-size:14px;line-height:1.3}
+  .fixa .cta{min-height:46px;padding:0 18px;font-size:13px}
+  @media (min-width:821px){.fixa{display:none}}
 </style>
 </head>
 <body>
 
+<div class="topo">
+  <div class="wrap">
+    <a class="marca" href="#">Guilherme <b>Hartje</b></a>
+    <nav class="menu" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#planos">Planos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#perguntas">Dúvidas</a>
+    </nav>
+  </div>
+</div>
+
 <header class="hero">
   <div class="wrap">
     <div>
-      <h1>Consultoria de treino online, feita para o seu objetivo.</h1>
+      <span class="tag">Treino personalizado · presencial e online</span>
+      <h1>Treino feito<br>pra <span class="r">você</span><br>evoluir.</h1>
       <p class="lead">Eu monto e ajusto o seu treino de acordo com a sua rotina, o seu nível e a sua meta. Você treina com direção e com alguém acompanhando de perto.</p>
       <div class="acao">
-        <a class="cta" id="cta-principal" data-cta href="https://ig.me/m/guilhermehartje.fit" target="_blank" rel="noopener">Quero minha consultoria</a>
+        <a class="cta" id="cta-principal" data-cta href="https://wa.me/5547997407058" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
+          Quero começar
+        </a>
         <span class="nota">Você fala direto comigo e eu explico como funciona.</span>
       </div>
       <ul class="fatos">
         <li>Personal trainer</li>
         <li>Formado em Educação Física</li>
         <li>Especialista em biomecânica e cinesiologia do exercício</li>
-        <li>Atendimento online</li>
+        <li>Presencial e online</li>
         <li id="fato-cref" hidden></li>
       </ul>
     </div>
-
     <figure class="retrato">
-      <img src="foto.jpg" alt="Guilherme Hartje, personal trainer, de boné e camiseta preta, com os braços cruzados" width="900" height="1200" fetchpriority="high" decoding="async">
+      <img src="foto.jpg" alt="Guilherme Hartje, de boné e camiseta preta, com os braços cruzados" width="900" height="1200" fetchpriority="high" decoding="async">
+      <figcaption>Acompanhamento<br>de perto</figcaption>
     </figure>
   </div>
 </header>
 
+<div class="faixa" aria-hidden="true"><div>Hipertrofia<span>●</span>Emagrecimento<span>●</span>Presencial<span>●</span>Online<span>●</span>Constância<span>●</span>Resultado real<span>●</span>Hipertrofia<span>●</span>Emagrecimento<span>●</span>Presencial<span>●</span>Online<span>●</span>Constância<span>●</span>Resultado real<span>●</span></div></div>
+
 <main>
   <section class="problema" id="problema">
     <div class="wrap">
+      <span class="tag">O problema</span>
       <h2>Treinar sem direção cansa e não leva a lugar nenhum</h2>
       <div class="linhas">
         <p class="linha">Você segue treino copiado da internet que não foi pensado para você.</p>
         <p class="linha">Treina há meses e não sabe se está evoluindo de verdade.</p>
         <p class="linha">Começa animado, perde o ritmo e recomeça do zero.</p>
       </div>
-      <p class="saida">Com um treino individual e acompanhamento, cada semana tem um propósito.</p>
+      <p class="saida">Com um treino individual e acompanhamento, <b>cada semana tem um propósito.</b></p>
+    </div>
+  </section>
+
+  <section class="servicos" id="servicos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="tag">Serviços</span><h2>Como eu posso<br>te ajudar</h2></div>
+        <p>Do seu lado na academia ou de onde você estiver: o plano é sempre montado do zero pra você.</p>
+      </div>
+      <div class="grade4">
+        <article class="serv">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 7v10M18 7v10M3 10v4M21 10v4M6 12h12"/></svg>
+          <h3>Treino presencial</h3>
+          <p>Correção de execução, ajuste de carga e motivação na hora, em Guaramirim e região.</p>
+        </article>
+        <article class="serv">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg>
+          <h3>Consultoria online</h3>
+          <p>Treino no aplicativo, com vídeos dos exercícios e suporte direto pelo WhatsApp.</p>
+        </article>
+        <article class="serv">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2c3 4 6 7 6 11a6 6 0 0 1-12 0c0-2 1-4 2-5 0 2 1 3 2 3 0-3 1-6 2-9z"/></svg>
+          <h3>Emagrecimento</h3>
+          <p>Perder gordura sem perder músculo, com treino que cabe na sua rotina.</p>
+        </article>
+        <article class="serv">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg>
+          <h3>Hipertrofia</h3>
+          <p>Ganho de massa muscular com progressão de carga planejada semana a semana.</p>
+        </article>
+      </div>
     </div>
   </section>
 
   <section id="como-funciona">
     <div class="wrap">
-      <h2>Como funciona a consultoria</h2>
+      <div class="sec-head">
+        <div><span class="tag">O método</span><h2>Como funciona</h2></div>
+        <p>Três passos simples. O que muda é que você nunca fica sozinho com uma planilha parada.</p>
+      </div>
       <ol class="passos">
         <li>
           <h3>Conversa inicial</h3>
@@ -351,7 +315,7 @@
         </li>
         <li>
           <h3>Acompanhamento e ajustes</h3>
-          <p>Conforme você evolui, o treino muda. Você não fica sozinho com uma planilha parada.</p>
+          <p>Conforme você evolui, o treino muda. Dúvidas e correções direto comigo, sem intermediário.</p>
         </li>
       </ol>
       <div class="incluso" id="incluso" hidden>
@@ -361,19 +325,64 @@
     </div>
   </section>
 
+  <section class="planos" id="planos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div><span class="tag">Planos</span><h2>Escolha seu plano</h2></div>
+        <p>Toque no plano e me chame no WhatsApp. Eu te passo os valores e tiro suas dúvidas antes de você fechar.</p>
+      </div>
+      <div class="grade3">
+        <article class="plano">
+          <div><h3>Presencial</h3><p class="sub">Guaramirim e região</p></div>
+          <ul>
+            <li>Avaliação inicial e final</li>
+            <li>Escolha dos exercícios</li>
+            <li>Planejamento personalizado</li>
+            <li>Acompanhamento semanal</li>
+          </ul>
+          <a class="cta-sec" data-cta data-plano="Presencial" href="https://wa.me/5547997407058" target="_blank" rel="noopener">Consultar valores</a>
+        </article>
+        <article class="plano destaque">
+          <span class="selo">MAIS COMPLETO</span>
+          <div><h3>Online VIP</h3><p class="sub">Plano trimestral</p></div>
+          <ul>
+            <li>Avaliação física inicial</li>
+            <li>Planejamento personalizado</li>
+            <li>Suporte no WhatsApp</li>
+            <li>Ajustes constantes</li>
+            <li>Aplicativo próprio</li>
+          </ul>
+          <a class="cta" data-cta data-plano="Online VIP" href="https://wa.me/5547997407058" target="_blank" rel="noopener">Consultar valores</a>
+        </article>
+        <article class="plano">
+          <div><h3>Online Basic</h3><p class="sub">Plano mensal</p></div>
+          <ul>
+            <li>Planejamento personalizado</li>
+            <li>Suporte no WhatsApp</li>
+            <li>Aplicativo próprio</li>
+          </ul>
+          <a class="cta-sec" data-cta data-plano="Online Basic" href="https://wa.me/5547997407058" target="_blank" rel="noopener">Consultar valores</a>
+        </article>
+      </div>
+      <div class="diferenciais"><b>Em todos os planos:</b><span>Treinar gerando saúde</span><span>Acompanhamento contínuo</span><span>Foco em resultado real</span><span>Suporte direto comigo</span></div>
+    </div>
+  </section>
+
   <section class="prova" id="resultados" hidden>
     <div class="wrap">
-      <h2>O que dizem os alunos</h2>
+      <span class="tag">Alunos</span>
+      <h2 style="margin-bottom:40px">O que dizem os alunos</h2>
       <div class="depoimentos" id="depoimentos"></div>
     </div>
   </section>
 
   <section class="perfil-ideal">
     <div class="wrap">
-      <h2>Para quem a consultoria faz sentido</h2>
+      <span class="tag">Sinceridade</span>
+      <h2 style="margin-bottom:48px">Pra quem faz sentido</h2>
       <div class="duas">
-        <div>
-          <h3>É para você se</h3>
+        <div class="sim">
+          <h3>É pra você se</h3>
           <ul>
             <li>Quer treinar com método e deixar de improvisar.</li>
             <li>Está disposto a seguir o plano com constância.</li>
@@ -381,7 +390,7 @@
           </ul>
         </div>
         <div class="nao">
-          <h3>Não é para você se</h3>
+          <h3>Não é pra você se</h3>
           <ul>
             <li>Espera resultado sem esforço e sem rotina.</li>
             <li>Busca promessa de mudança rápida e milagrosa.</li>
@@ -392,27 +401,40 @@
     </div>
   </section>
 
-  <section class="sobre">
+  <section class="sobre" id="sobre">
     <div class="wrap">
-      <h2>Quem vai acompanhar você</h2>
-      <p class="nome">Guilherme Hartje</p>
-      <p>Sou personal trainer em Guaramirim, Santa Catarina, formado em Educação Física e especialista em biomecânica e cinesiologia do exercício. Trabalho com treino individualizado porque cada pessoa tem uma rotina, um corpo e um objetivo diferentes.</p>
-      <p>No Instagram eu compartilho treino, dicas e um pouco de humor de academia. <a class="link-perfil" href="https://www.instagram.com/guilhermehartje.fit/" target="_blank" rel="noopener" data-seguir>Veja o perfil @guilhermehartje.fit</a>.</p>
-      <p id="sobre-cref" hidden></p>
-      <a class="cta-sec" href="https://www.instagram.com/guilhermehartje.fit/" target="_blank" rel="noopener" data-seguir>Seguir @guilhermehartje.fit</a>
+      <figure>
+        <img src="foto-corrida.jpg" alt="Guilherme Hartje em uma corrida de rua" width="300" height="400" decoding="async">
+      </figure>
+      <div class="txt">
+        <span class="tag">Quem vai te acompanhar</span>
+        <h2>Prazer,<br>Guilherme</h2>
+        <p class="nome">Guilherme Hartje</p>
+        <p>Sou personal trainer em Guaramirim, Santa Catarina, formado em Educação Física e especialista em biomecânica e cinesiologia do exercício. Trabalho com treino individualizado porque cada pessoa tem uma rotina, um corpo e um objetivo diferentes.</p>
+        <p>No Instagram eu compartilho treino, dicas e um pouco de humor de academia. <a class="link-perfil" href="https://www.instagram.com/guilhermehartje.fit/" target="_blank" rel="noopener" data-seguir>Veja o perfil @guilhermehartje.fit</a>.</p>
+        <p id="sobre-cref" hidden></p>
+        <ul class="formacao">
+          <li>Bacharelado em Educação Física</li>
+          <li>Biomecânica e cinesiologia do exercício</li>
+          <li>Hipertrofia e emagrecimento</li>
+          <li>Funcional, Hyrox e Abs</li>
+        </ul>
+        <a class="cta-sec" href="https://www.instagram.com/guilhermehartje.fit/" target="_blank" rel="noopener" data-seguir>Seguir @guilhermehartje.fit</a>
+      </div>
     </div>
   </section>
 
   <section class="perguntas" id="perguntas">
     <div class="wrap">
-      <h2>Perguntas frequentes</h2>
+      <span class="tag">Dúvidas</span>
+      <h2 style="margin-bottom:32px">Perguntas frequentes</h2>
       <details>
         <summary>Como é o primeiro contato?</summary>
-        <p>Você me chama, conta seu objetivo e sua rotina, e eu explico como a consultoria funciona e se ela faz sentido para você.</p>
+        <p>Você me chama no WhatsApp, conta seu objetivo e sua rotina, e eu explico como funciona e qual plano faz mais sentido pra você.</p>
       </details>
       <details>
-        <summary>A consultoria é online?</summary>
-        <p>Sim. O atendimento e o acompanhamento são feitos online, então você pode estar em qualquer lugar.</p>
+        <summary>Qual a diferença entre presencial e online?</summary>
+        <p>No presencial eu estou do seu lado no treino, em Guaramirim e região. No online você recebe o treino no aplicativo e fala comigo pelo WhatsApp, de qualquer lugar.</p>
       </details>
       <details>
         <summary>Serve para quem está começando?</summary>
@@ -420,11 +442,11 @@
       </details>
       <details>
         <summary>Quanto custa?</summary>
-        <p id="faq-preco">Os valores dependem do plano e do seu objetivo. Me chame, conte o que você precisa e eu te passo as opções na conversa inicial.</p>
+        <p id="faq-preco">Os valores dependem do plano e do seu objetivo. Me chame no WhatsApp, conte o que você precisa e eu te passo as opções e as formas de pagamento.</p>
       </details>
       <details>
         <summary>Como eu recebo o treino e os ajustes?</summary>
-        <p id="faq-formato">Depois da conversa inicial eu monto o seu plano e te envio pelo canal combinado. Conforme você evolui, eu ajusto o treino.</p>
+        <p id="faq-formato">O treino fica no meu aplicativo próprio, e eu ajusto o plano conforme você evolui.</p>
       </details>
       <details>
         <summary>Preciso treinar em academia?</summary>
@@ -437,24 +459,35 @@
     </div>
   </section>
 
-  <section class="final escuro" id="contato">
+  <section class="final" id="contato">
     <div class="wrap">
-      <h2>Vamos montar o seu plano?</h2>
-      <p>Chame o Guilherme agora, conte seu objetivo e descubra como a consultoria pode funcionar para você.</p>
-      <p class="preco" id="preco-final" hidden></p>
-      <a class="cta" id="cta-final" data-cta href="https://ig.me/m/guilhermehartje.fit" target="_blank" rel="noopener">Quero minha consultoria</a>
-      <span class="secundario">Prefere conhecer antes? <a class="link-perfil" href="https://www.instagram.com/guilhermehartje.fit/" target="_blank" rel="noopener" data-seguir>Veja o perfil no Instagram</a>.</span>
+      <span class="stripe"><span class="display" style="font-size:22px;letter-spacing:2px">Bora treinar?</span></span>
+      <h2 style="margin-top:22px">Vamos montar<br>o seu plano?</h2>
+      <p>Me chama agora, conta seu objetivo e descobre como eu posso te ajudar a chegar lá.</p>
+      <p class="preco-final" id="preco-final" hidden></p>
+      <a class="cta" id="cta-final" data-cta href="https://wa.me/5547997407058" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.2-4.5A9 9 0 1 1 21 12z"/></svg>
+        Chamar no WhatsApp
+      </a>
+      <div class="contatos">
+        <a href="https://wa.me/5547997407058" target="_blank" rel="noopener" data-cta>WhatsApp (47) 99740-7058</a>
+        <a href="https://www.instagram.com/guilhermehartje.fit/" target="_blank" rel="noopener" data-seguir>Instagram @guilhermehartje.fit</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">Guilherme Hartje, personal trainer em Guaramirim (SC).<span id="rodape-cref"></span><span class="aviso" id="aviso-medicao" hidden>Este site usa ferramentas de medição (Meta e Google) para entender o desempenho da divulgação. Não coletamos dados além do que essas ferramentas registram.</span></div>
+  <div class="wrap">
+    <span>Guilherme Hartje, personal trainer em Guaramirim (SC)<span id="rodape-cref"></span></span>
+    <span>© <span id="ano">2026</span></span>
+    <span class="aviso" id="aviso-medicao" hidden>Este site usa ferramentas de medição (Meta e Google) para entender o desempenho da divulgação. Não coletamos dados além do que essas ferramentas registram.</span>
+  </div>
 </footer>
 
 <div class="fixa" id="fixa" aria-hidden="true">
-  <b>Consultoria de treino online</b>
-  <a class="cta" data-cta href="https://ig.me/m/guilhermehartje.fit" target="_blank" rel="noopener" tabindex="-1">Quero minha consultoria</a>
+  <b>Treino feito pra você</b>
+  <a class="cta" data-cta href="https://wa.me/5547997407058" target="_blank" rel="noopener" tabindex="-1">Quero começar</a>
 </div>
 
 <script>
@@ -462,25 +495,21 @@
      CONFIGURAÇÃO — é só preencher aqui. O que ficar vazio não aparece na página.
      ===================================================================== */
   var CONFIG = {
-    // WhatsApp com DDI e DDD, só números. Ex.: "5547999999999". Vazio = botões abrem o Direct do Instagram.
+    // WhatsApp com DDI e DDD, só números.
     whatsapp: "5547997407058",
-    mensagem: "Oi, Guilherme! Vi sua página e quero saber mais sobre a consultoria de treino online.",
+    mensagem: "Oi, Guilherme! Vi seu site e quero saber mais sobre o treino.",
 
-    // Registro profissional. Ex.: "CREF 000000-G/SC"
+    // Registro profissional. Ex.: "CREF 000000-G/SC" (aparece no topo, no Sobre e no rodapé)
     cref: "",
 
-    // Valor ou faixa de preço. Ex.: "Planos a partir de R$ 000/mês."
-    preco: "",
-
-    // Como o aluno recebe treino e ajustes. Ex.: "Você recebe o treino no aplicativo e eu ajusto toda semana pelo WhatsApp."
-    formato: "O treino fica no meu aplicativo próprio, e eu ajusto o plano conforme você evolui.",
+    // Como o aluno recebe treino e ajustes.
+    formato: "O treino fica no meu aplicativo próprio, com os vídeos dos exercícios, e eu ajusto o plano conforme você evolui. Dúvidas, direto comigo no WhatsApp.",
 
     // O que está incluso. Ex.: ["Treino individual", "Ajustes conforme sua evolução", "Suporte pelo WhatsApp"]
-    incluso: [],
+    incluso: ["Treino individual", "Aplicativo com vídeos", "Ajustes conforme sua evolução", "Suporte pelo WhatsApp"],
 
     // Depoimentos reais, com autorização dos alunos. Ex.:
     // [{ nome: "Ana", resultado: "Perdeu 6 kg em 3 meses", texto: "Pela primeira vez consegui manter a rotina.", foto: "fotos/ana.jpg" }]
-    // "resultado" e "foto" são opcionais.
     depoimentos: [],
 
     // Pixel da Meta (só números) e Google Analytics 4 (ex.: "G-XXXXXXXXXX")
@@ -491,25 +520,25 @@
   (function () {
     var $ = function (id) { return document.getElementById(id); };
     var ctas = document.querySelectorAll("[data-cta]");
+    $("ano").textContent = new Date().getFullYear();
 
-    // ---- Destino dos botões ----
+    // ---- Destino dos botões (cada plano manda uma mensagem própria) ----
     if (CONFIG.whatsapp) {
-      var url = "https://wa.me/" + CONFIG.whatsapp.replace(/\D/g, "") + "?text=" + encodeURIComponent(CONFIG.mensagem);
-      ctas.forEach(function (a) { a.href = url; });
+      var num = CONFIG.whatsapp.replace(/\D/g, "");
+      ctas.forEach(function (a) {
+        var plano = a.getAttribute("data-plano");
+        var msg = plano ? "Oi, Guilherme! Vi seu site e tenho interesse no plano " + plano + "." : CONFIG.mensagem;
+        a.href = "https://wa.me/" + num + "?text=" + encodeURIComponent(msg);
+      });
     }
 
     // ---- CREF ----
     if (CONFIG.cref) {
       var f = $("fato-cref"); f.textContent = CONFIG.cref; f.hidden = false;
       var sc = $("sobre-cref"); sc.textContent = "Registro profissional: " + CONFIG.cref + "."; sc.hidden = false;
-      $("rodape-cref").textContent = " " + CONFIG.cref + ".";
+      $("rodape-cref").textContent = " · " + CONFIG.cref;
     }
 
-    // ---- Preço e formato ----
-    if (CONFIG.preco) {
-      $("faq-preco").textContent = CONFIG.preco + " Os detalhes e as formas de pagamento eu explico na conversa inicial.";
-      var pf = $("preco-final"); pf.textContent = CONFIG.preco; pf.hidden = false;
-    }
     if (CONFIG.formato) $("faq-formato").textContent = CONFIG.formato;
 
     // ---- O que está incluso ----
@@ -558,11 +587,10 @@
     }
     if (medindo) $("aviso-medicao").hidden = false;
 
-    // Clique no botão de consultoria = Lead. Clique em seguir = SeguirInstagram.
     ctas.forEach(function (a) {
       a.addEventListener("click", function () {
         if (window.fbq) fbq("track", "Lead");
-        if (window.gtag) gtag("event", "generate_lead");
+        if (window.gtag) gtag("event", "generate_lead", { plano: a.getAttribute("data-plano") || "geral" });
       });
     });
     document.querySelectorAll("[data-seguir]").forEach(function (a) {
@@ -580,7 +608,6 @@
     var principal = document.getElementById("cta-principal");
     var final = document.getElementById("cta-final");
     if (!("IntersectionObserver" in window)) return;
-
     var principalVisivel = true, finalVisivel = false;
     function atualiza() {
       var mostrar = !principalVisivel && !finalVisivel;
